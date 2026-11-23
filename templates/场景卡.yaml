@@ -1,0 +1,66 @@
+# 场景卡内部格式（Agent 落盘用，用户不需要手改）
+# 默认由 Agent 对话式起草，确认后写入 <系列>/_drafts/scenes.yaml
+# 字段规则见 references/02-场景卡规范.md；交互流程见 references/06-对话式建卡.md
+# 一组 = 一页书；先定稿，再出图。
+
+series:
+  name: 赛里木湖的一天
+  type: story            # story | single
+  original_policy: generate   # generate | existing
+  languages: [en, cn]
+
+scenes:
+  - id: "01"
+    scene: 破晓湖雾
+    time: "06:10"
+    dominant_color: 雾蓝灰
+    keep:
+      - 湖面
+      - 远山脊线
+      - 前景芦苇与湿石
+      - 贴水薄雾
+    stamp_elements:
+      - 远山脊线
+      - 薄雾
+      - 芦苇
+    title_en: FIRST LIGHT ON WATER
+    verse_en:
+      - The mist is still asleep.
+      - The lake is already awake.
+    title_cn: 雾醒之前
+    verse_cn:
+      - 雾还没有醒，
+      - 湖先醒了。
+    original_prompt: >
+      真实旅行摄影，清晨 6:10 的赛里木湖，湖面浮着薄雾，远山只露出冷灰色的脊线，
+      天空是低饱和的冷蓝灰。竖构图 3:4。手机随手拍，24mm 广角，低机位贴近水面，
+      自然光，真实色彩，轻微噪点，无滤镜，无文字，无水印。前景左侧有一小片芦苇和湿石，
+      中景是平静的湖面和一层薄雾，远景是模糊的山脊；右侧远处有一辆停着的车和两个很小的
+      游客身影。地平线略低于画面中线，湖面占下半部，天空占上半部。避免 HDR、电影感调色、
+      塑料质感、完美对称、过度锐化、无人机航拍感。
+    notes: 山脊走向为全系列基准
+
+  - id: "02"
+    scene: 日出金湖
+    time: "07:40"
+    dominant_color: 金橙
+    keep:
+      - 湖面光带
+      - 低角度太阳
+      - 左侧毡房轮廓
+      - 前景湿石
+    stamp_elements:
+      - 毡房
+      - 朝阳
+      - 湖面光带
+    title_en: GOLDEN LAKE AT DAWN
+    verse_en:
+      - Gold arrives without a sound.
+      - The water keeps it.
+    title_cn: 日出金湖
+    verse_cn:
+      - 光落下来，没有声音。
+      - 湖水把它留下。
+    original_prompt: >
+      （按同一写法补全：时间、机位、光线、前景/中景/远景、真实感约束。）
+    notes: 毡房与 06 为同一顶，位于湖东南岸
