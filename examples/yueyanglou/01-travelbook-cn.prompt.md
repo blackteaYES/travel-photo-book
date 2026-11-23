@@ -35,24 +35,14 @@
 - 诗句（两行中文）：雾把湖藏了一半，／楼没有藏。
 ```
 
-## 复现命令
-
-```bash
-python "C:\Users\15206\.trae-cn\skills\gpt-image-2-1.1.2\scripts\generate.py" \
-  --prompt "<上方提示词全文>" \
-  --image "D:\Code\demos\001-旅行照片书\003-岳阳楼的一天\01-湖雾楼影\01-original.png" \
-  --out "D:\Code\demos\001-旅行照片书\003-岳阳楼的一天\01-湖雾楼影\03-travelbook-cn.png" \
-  --model gpt-image-2.6-sunburst --size 1152x1536 --timeout 600
-```
-
 ## 调用记录
 
 ```
-生图 skill：gpt-image-2-1.1.2
-参考图：D:\Code\demos\001-旅行照片书\003-岳阳楼的一天\01-湖雾楼影\01-original.png
-输出：D:\Code\demos\001-旅行照片书\003-岳阳楼的一天\01-湖雾楼影\03-travelbook-cn.png
+生图 skill：gpt-image-2-1.1.2（宿主已安装的 gpt-image-2）
+参考图：examples/yueyanglou/01-original.png（本地原图，未随仓库分发）
+输出：examples/yueyanglou/03-travelbook-cn.png（对外分发时压缩为 01.jpg）
 画幅：1152x1536 → 1086x1448（3:4）
-参数：gpt-image-2.6-sunburst，image-to-image
+参数：gpt-image-2.6-sunburst，image-to-image，单次调用
 ```
 
 ## 尝试记录

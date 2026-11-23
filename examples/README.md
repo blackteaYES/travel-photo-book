@@ -11,15 +11,15 @@
 
 | 幕 | 时间 | 场景 | 主色 | 标题 | 文件 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | 06:05 | 湖雾楼影 | 雾蓝灰 | 雾里名楼 | [01.jpg](./01.jpg) |
-| 02 | 07:25 | 琉璃晨光 | 琉璃金 | 瓦上晨光 | [02.jpg](./02.jpg) |
-| 03 | 09:40 | 登楼望湖 | 洞庭青 | 楼上望湖 | [03.jpg](./03.jpg) |
-| 04 | 12:20 | 檐下正午 | 朱红 | 檐下正午 | [04.jpg](./04.jpg) |
-| 05 | 16:35 | 湖上风来 | 芦苇黄 | 湖上风来 | [05.jpg](./05.jpg) |
-| 06 | 18:45 | 灯起巴陵 | 暮紫 | 灯起巴陵 | [06.jpg](./06.jpg) |
+| 01 | 06:05 | 湖雾楼影 | 雾蓝灰 | 雾里名楼 | [01.jpg](./yueyanglou/01.jpg) |
+| 02 | 07:25 | 琉璃晨光 | 琉璃金 | 瓦上晨光 | [02.jpg](./yueyanglou/02.jpg) |
+| 03 | 09:40 | 登楼望湖 | 洞庭青 | 楼上望湖 | [03.jpg](./yueyanglou/03.jpg) |
+| 04 | 12:20 | 檐下正午 | 朱红 | 檐下正午 | [04.jpg](./yueyanglou/04.jpg) |
+| 05 | 16:35 | 湖上风来 | 芦苇黄 | 湖上风来 | [05.jpg](./yueyanglou/05.jpg) |
+| 06 | 18:45 | 灯起巴陵 | 暮紫 | 灯起巴陵 | [06.jpg](./yueyanglou/06.jpg) |
 
-- [scenes.yaml](./scenes.yaml)：本组的场景卡
-- [01-travelbook-cn.prompt.md](./01-travelbook-cn.prompt.md)：01 幕的书页记录，可作为 prompt md 的完整样例
+- [scenes.yaml](./yueyanglou/scenes.yaml)：本组的场景卡
+- [01-travelbook-cn.prompt.md](./yueyanglou/01-travelbook-cn.prompt.md)：01 幕的书页记录，可作为 prompt md 的完整样例
 
 ## 已知偏差
 
