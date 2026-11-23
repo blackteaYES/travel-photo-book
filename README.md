@@ -4,9 +4,16 @@
 
 这是一个可安装的 Agent Skill，不是模型，也不带额度。它负责结构分析、场景卡、提示词与质检，出图交给宿主已有的生图能力。
 
-- 版本：`0.3.0`
+- 版本：`0.3.0`（首个公开版本）
 - 实测：赛里木湖 11 组 33 张双语成品；岳阳楼 6 幕中文单语（含已知偏差）
-- 许可：MIT。版式提示词原文版权归原作者，见文末。
+- 许可：MIT。版式提示词原文版权归原作者，见 [NOTICE](./NOTICE)。
+
+## 版本与发布
+
+- 当前版本：`0.3.0`（首个公开版本）
+- Release：[github.com/blackteaYES/travel-photo-book/releases](https://github.com/blackteaYES/travel-photo-book/releases)
+- 变更记录：[CHANGELOG.md](./CHANGELOG.md)
+- 下载安装：优先使用 Release 里的 `travel-photo-book-v0.3.0.zip`；也可以克隆仓库后取 `v0.3.0` tag。
 
 <table>
   <tr>
@@ -43,6 +50,10 @@
 
 ## 安装
 
+### 前置条件
+
+宿主需要有一个**支持参考图（图生图）**的生图 skill，并能输出 3:4 或 2:3。纯文生图 skill 不能跑通：书页照片会变成虚构场景，直接判失败。
+
 把本目录放进技能目录，保持目录名 `travel-photo-book`：
 
 - Claude Code：`~/.claude/skills/travel-photo-book/`
@@ -50,7 +61,7 @@
 - Trae CN：`~/.trae-cn/skills/travel-photo-book/`
 - 项目级：项目下的 `.claude/skills/`、`.agents/skills/` 或 `.trae-cn/skills/`
 
-保留 `SKILL.md`、`references/`、`templates/` 即可，`examples/` 可以不装。
+保留 `SKILL.md`、`references/`、`templates/` 即可，`examples/` 可以不装。`CHANGELOG.md` 与 `NOTICE` 可选，建议保留。
 
 装好后，Agent 能读到 `SKILL.md` 就能用。支持 `$` 语法的宿主也可以直接 `$travel-photo-book` 再加一句需求。
 
@@ -175,7 +186,11 @@ Agent：已更新 04，其余五幕不动。确认后开始出图。
 travel-photo-book/
 ├── README.md
 ├── SKILL.md                    # 技能主文件：流程、硬约束、质检门
+├── CHANGELOG.md                # 版本变更记录
+├── NOTICE                      # 第三方提示词版权说明
 ├── LICENSE
+├── release-notes/
+│   └── v0.3.0.md               # v0.3.0 Release 正文
 ├── references/
 │   ├── 01-结构层提取.md        # 出提示词前的结构分析清单
 │   ├── 02-场景卡规范.md        # 输入格式、校验规则、自定义方式
@@ -196,4 +211,4 @@ travel-photo-book/
 
 - 版式提示词原文：《我用了一条提示词，把相册里吃灰的旅行照片做成了一本书》，2026-10-09，https://mp.weixin.qq.com/s/XGVNMfvjCVg6u6d8874yag
 - 实测依据：赛里木湖 11 组 33 张双语成品；岳阳楼 6 幕中文单语。
-- 提示词原文版权归原作者，本仓库仅作版式研究与复用记录；商用前请自行确认授权。
+- 提示词原文版权归原作者，本仓库仅作版式研究与复用记录；商用前请自行确认授权。完整说明见 [NOTICE](./NOTICE)。

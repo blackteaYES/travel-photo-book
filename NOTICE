@@ -1,0 +1,10 @@
+# NOTICE
+
+This repository includes a layout prompt text derived from:
+
+- 《我用了一条提示词，把相册里吃灰的旅行照片做成了一本书》, 2026-10-09
+- https://mp.weixin.qq.com/s/XGVNMfvjCVg6u6d8874yag
+
+The copyright of the original prompt text belongs to its original author. The MIT license in `LICENSE` applies to the original code and documentation in this repository, but does not grant rights to the third-party prompt text. Confirm authorization before commercial use.
+
+The relevant text appears in `references/04-提示词-英文版.md` and `references/05-提示词-中文版.md`.

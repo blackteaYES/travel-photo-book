@@ -3,3 +3,5 @@ Thumbs.db
 Desktop.ini
 *.tmp
 _drafts/*.prompt.txt
+dist/
+*.zip
