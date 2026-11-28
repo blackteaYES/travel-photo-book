@@ -4,31 +4,121 @@
 
 这是一个可安装的 Agent Skill，不是模型，也不带额度。它负责结构分析、场景卡、提示词与质检，出图交给宿主已有的生图能力。
 
-- 版本：`0.3.1`
-- 实测：3 套 17 组 45 张；赛里木湖 6 幕中英双语、单张精选 5 例中英双语、岳阳楼 6 幕中文单语（含已知偏差）
-- 许可：MIT。版式提示词原文版权归原作者，见 [NOTICE](./NOTICE)。
-
-## 版本与发布
-
-- 当前版本：`0.3.1`
-- Release：[github.com/blackteaYES/travel-photo-book/releases](https://github.com/blackteaYES/travel-photo-book/releases)
-- 变更记录：[CHANGELOG.md](./CHANGELOG.md)
-- 下载安装：优先使用 Release 里的 `travel-photo-book-v0.3.1.zip`；也可以克隆仓库后取 `v0.3.1` tag。
+一套版式，三种用法。下面三套都是实测输出，不是示意图。
 
 <table>
   <tr>
-    <td><img src="./examples/sailimu/01-cn.jpg" width="200"></td>
-    <td><img src="./examples/singles/001-cn.jpg" width="200"></td>
-    <td><img src="./examples/yueyanglou/01.jpg" width="200"></td>
+    <td align="center"><img src="./examples/sailimu/02-cn.jpg" width="255"></td>
+    <td align="center"><img src="./examples/singles/001-cn.jpg" width="255"></td>
+    <td align="center"><img src="./examples/yueyanglou/06.jpg" width="255"></td>
   </tr>
   <tr>
-    <td align="center">赛里木湖 · 破晓湖雾</td>
-    <td align="center">单张精选 · 布达拉宫</td>
-    <td align="center">岳阳楼 · 湖雾楼影</td>
+    <td align="center"><sub>赛里木湖 · 日出金湖</sub></td>
+    <td align="center"><sub>单张精选 · 布达拉宫</sub></td>
+    <td align="center"><sub>岳阳楼 · 灯起巴陵</sub></td>
   </tr>
 </table>
 
-> 三套实测共 17 组、45 张图；仓库只保留压缩书页，说明与已知偏差见 [examples](./examples/README.md)。
+## 三套实测
+
+### 赛里木湖的一天 · 6 幕中英双语 · 12 张书页
+
+同一个湖，从 06:10 的雾到 21:30 的银河。六幕主色依次是雾蓝灰、金橙、草绿、灰绿、紫金、深蓝；同一片湖、同一侧山脊贯穿全组。中英双语各一版，下图交替展示两种语言，版式不变。
+
+**看点**：主色是否跟着时间走，中英双语是否只换右页文字。
+
+<table>
+  <tr>
+    <td align="center"><img src="./examples/sailimu/01-cn.jpg" width="240"></td>
+    <td align="center"><img src="./examples/sailimu/02-en.jpg" width="240"></td>
+    <td align="center"><img src="./examples/sailimu/03-cn.jpg" width="240"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>01 破晓湖雾 · 中文</sub></td>
+    <td align="center"><sub>02 日出金湖 · EN</sub></td>
+    <td align="center"><sub>03 环湖野花 · 中文</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./examples/sailimu/04-en.jpg" width="240"></td>
+    <td align="center"><img src="./examples/sailimu/05-cn.jpg" width="240"></td>
+    <td align="center"><img src="./examples/sailimu/06-en.jpg" width="240"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>04 果子沟弯桥 · EN</sub></td>
+    <td align="center"><sub>05 黄昏雪山 · 中文</sub></td>
+    <td align="center"><sub>06 星夜毡房 · EN</sub></td>
+  </tr>
+</table>
+
+05 幕左页实际取到紫色，与脚本写的「紫金」有冷暖差，按「提取一种主导色」判合格。
+
+[系列说明、场景卡与 prompt 记录 →](./examples/sailimu/README.md)
+
+### 单张精选 · 5 例中英双语 · 10 张书页
+
+不串故事，一景一页。布达拉宫、维多利亚港、冈仁波齐、草原月升、秋林河流各一例，用来验证同一份版式提示词换场景后是否还站得住：建筑没有扭曲，夜景主色与暗部细节都保住了。
+
+**看点**：建筑不变形、夜景主色不跑、暗部不糊、高纹理纸感还在。
+
+<table>
+  <tr>
+    <td align="center"><img src="./examples/singles/001-cn.jpg" width="240"></td>
+    <td align="center"><img src="./examples/singles/002-en.jpg" width="240"></td>
+    <td align="center"><img src="./examples/singles/003-cn.jpg" width="240"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>001 布达拉宫 · 中文</sub></td>
+    <td align="center"><sub>002 维多利亚港 · EN</sub></td>
+    <td align="center"><sub>003 冈仁波齐 · 中文</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./examples/singles/004-en.jpg" width="240"></td>
+    <td align="center"><img src="./examples/singles/005-cn.jpg" width="240"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>004 草原月升 · EN</sub></td>
+    <td align="center"><sub>005 秋林河流 · 中文</sub></td>
+    <td align="center"></td>
+  </tr>
+</table>
+
+[系列说明与 prompt 记录 →](./examples/singles/README.md)
+
+### 岳阳楼的一天 · 6 幕仅中文 · 6 张书页
+
+版式 6/6 通过，但这组不是「全部一次通过」。看点：同一座楼在六幕里是否还是同一座楼。保留这组，是为了标出提示词锁不住的边界：
+
+- **跨幕楼体不一致**：02 是三重檐，06 更瘦高、顶部塔尖，01 又是逆光剪影，不是同一座楼。
+- **02 原图真实感不足**：饱和度高、HDR 与图库感明显，檐下出现「岳阳楼」匾额文字。
+- **05 时间与光对不上**：写的是 16:35，出图太阳偏低，接近日落。
+
+<table>
+  <tr>
+    <td align="center"><img src="./examples/yueyanglou/01.jpg" width="240"></td>
+    <td align="center"><img src="./examples/yueyanglou/02.jpg" width="240"></td>
+    <td align="center"><img src="./examples/yueyanglou/03.jpg" width="240"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>01 湖雾楼影</sub></td>
+    <td align="center"><sub>02 琉璃晨光</sub></td>
+    <td align="center"><sub>03 登楼望湖</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./examples/yueyanglou/04.jpg" width="240"></td>
+    <td align="center"><img src="./examples/yueyanglou/05.jpg" width="240"></td>
+    <td align="center"><img src="./examples/yueyanglou/06.jpg" width="240"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>04 檐下正午</sub></td>
+    <td align="center"><sub>05 湖上风来</sub></td>
+    <td align="center"><sub>06 灯起巴陵</sub></td>
+  </tr>
+</table>
+
+结论：版式能靠提示词锁死，地标身份与真实感必须人工把关。[完整记录与已知偏差 →](./examples/yueyanglou/README.md)
+
+> 三套共 17 组、45 张图，均在 `gpt-image-2.6-sunburst` 上完成；赛里木湖与单张精选为 `1152x1536`，岳阳楼实际输出 `1086x1448`，比例均为 3:4。仓库只保留 720×960 压缩书页，原图不随仓库分发。
 
 ## 能做什么
 
@@ -47,6 +137,14 @@
 - 不保证跨幕的同一道山脊、同一座楼完全一致，只能靠原图约束。
 - 不判断美感；结构可以逐项核对，好不好看仍要人看图。
 - 不提供额度，也不绑定某个网关或模型。
+
+## 版本与发布
+
+- 当前版本：`0.3.1`
+- Release：[github.com/blackteaYES/travel-photo-book/releases](https://github.com/blackteaYES/travel-photo-book/releases)
+- 变更记录：[CHANGELOG.md](./CHANGELOG.md)
+- 下载安装：优先使用 Release 里的 `travel-photo-book-v0.3.1.zip`；也可以克隆仓库后取 `v0.3.1` tag。
+- 许可：MIT。版式提示词原文版权归原作者，见 [NOTICE](./NOTICE)。
 
 ## 安装
 
@@ -123,48 +221,6 @@ Agent：已更新 04，其余五幕不动。确认后开始出图。
 每张图出完检查九项：50/50 分割、书脊居中、左右页等宽、书完整、单枚竖直邮票、左页单色、文字可读、无第二套排版、画幅正确。
 
 不通过就按 [失败模式](./references/03-失败模式.md) 做单点修复，一次只改一个约束，最多重试 2 次。
-
-## 实测示例
-
-三套实测覆盖了多幕故事与单页两种用法：
-
-| 系列 | 用法 | 规模 | 语言 | 书页 | 结论 |
-| --- | --- | --- | --- | --- | --- |
-| [赛里木湖的一天](./examples/sailimu/README.md) | 多幕故事 | 6 幕 | 中英双语 | 12 | 全部通过 |
-| [单张精选](./examples/singles/README.md) | 单页精选 | 5 例 | 中英双语 | 10 | 全部通过 |
-| [岳阳楼的一天](./examples/yueyanglou/README.md) | 多幕故事 | 6 幕 | 仅中文 | 6 | 版式通过，含已知偏差 |
-
-赛里木湖用一天里的六种光色检验「从原照提取主导色」；单张精选把同一份提示词换到建筑、夜景、雪山、暗光草原与高纹理秋林。11 组、33 张，未发生尺寸或端点回退，唯一偏差是 05 幕左页取到紫色而非「紫金」。
-
-### 岳阳楼：含已知偏差的一组
-
-2026-11-23 用本技能在宿主的 `gpt-image-2` 上跑的一组：6 幕、仅中文、12 张图（6 张原图 + 6 张书页）。
-
-| 幕 | 时间 | 场景 | 主色 | 标题 |
-| --- | --- | --- | --- | --- |
-| 01 | 06:05 | 湖雾楼影 | 雾蓝灰 | 雾里名楼 |
-| 02 | 07:25 | 琉璃晨光 | 琉璃金 | 瓦上晨光 |
-| 03 | 09:40 | 登楼望湖 | 洞庭青 | 楼上望湖 |
-| 04 | 12:20 | 檐下正午 | 朱红 | 檐下正午 |
-| 05 | 16:35 | 湖上风来 | 芦苇黄 | 湖上风来 |
-| 06 | 18:45 | 灯起巴陵 | 暮紫 | 灯起巴陵 |
-
-- 模型：`gpt-image-2.6-sunburst`
-- 请求 `1152x1536`，网关实际输出 `1086x1448`，比例仍为 3:4
-- 原图走 `/images/generations`，书页走 `/images/edits`，参考图均被接受
-- 版式：6/6 通过
-
-完整场景卡见 [examples/yueyanglou/scenes.yaml](./examples/yueyanglou/scenes.yaml)，一份书页记录见 [examples/yueyanglou/01-travelbook-cn.prompt.md](./examples/yueyanglou/01-travelbook-cn.prompt.md)。
-
-### 已知偏差
-
-这组不是「全部一次通过」，实测暴露了三条边界：
-
-1. **跨幕楼体不一致。** 02 是三重檐、檐下大匾额，06 更瘦高、顶部塔尖、城墙基座，01 又是逆光剪影。场景卡写了「同一座楼」，画面没有落实。提示词锁不住地标身份，只能靠原图。
-2. **原图真实性会失守。** 02 饱和度高、HDR 与图库感明显，檐下还出现「岳阳楼」匾额文字，不满足原图阶段「无文字、手机随手拍」的要求。
-3. **时间与光可能对不上。** 05 写的是 16:35，出图太阳偏低，接近日落。
-
-结论：版式可以靠提示词锁死，真实感与跨幕一致性必须人工把关。这两件事写进了 [SKILL.md](./SKILL.md) 的「不做什么」。
 
 ## 常见问题
 

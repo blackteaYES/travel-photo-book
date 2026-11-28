@@ -9,6 +9,29 @@
 
 本目录只保留压缩后的书页（宽 720，JPEG），原图不随仓库分发。
 
+<table>
+  <tr>
+    <td align="center"><img src="./01.jpg" width="220"></td>
+    <td align="center"><img src="./02.jpg" width="220"></td>
+    <td align="center"><img src="./03.jpg" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>01 湖雾楼影</sub></td>
+    <td align="center"><sub>02 琉璃晨光</sub></td>
+    <td align="center"><sub>03 登楼望湖</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./04.jpg" width="220"></td>
+    <td align="center"><img src="./05.jpg" width="220"></td>
+    <td align="center"><img src="./06.jpg" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>04 檐下正午</sub></td>
+    <td align="center"><sub>05 湖上风来</sub></td>
+    <td align="center"><sub>06 灯起巴陵</sub></td>
+  </tr>
+</table>
+
 | 幕 | 时间 | 场景 | 主色 | 标题 | 文件 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | 06:05 | 湖雾楼影 | 雾蓝灰 | 雾里名楼 | [01.jpg](./01.jpg) |

@@ -4,6 +4,19 @@
 
 示例书页均由提示词生成，不含第三方图库素材；随仓库以 MIT 分发。
 
+<table>
+  <tr>
+    <td align="center"><a href="./sailimu/README.md"><img src="./sailimu/02-cn.jpg" width="220"></a></td>
+    <td align="center"><a href="./singles/README.md"><img src="./singles/001-cn.jpg" width="220"></a></td>
+    <td align="center"><a href="./yueyanglou/README.md"><img src="./yueyanglou/06.jpg" width="220"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>赛里木湖 · 6 幕中英双语</sub></td>
+    <td align="center"><sub>单张精选 · 5 例中英双语</sub></td>
+    <td align="center"><sub>岳阳楼 · 6 幕仅中文</sub></td>
+  </tr>
+</table>
+
 | 系列 | 类型 | 规模 | 语言 | 书页 | 结论 |
 | --- | --- | --- | --- | --- | --- |
 | [赛里木湖的一天](./sailimu/README.md) | 多幕故事 | 6 幕 | 中英双语 | 12 | 全部通过 |

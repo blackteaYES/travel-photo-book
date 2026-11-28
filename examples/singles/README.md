@@ -11,6 +11,29 @@
 
 本目录只保留压缩后的 10 张书页（宽 720，JPEG），原图不随仓库分发。
 
+<table>
+  <tr>
+    <td align="center"><img src="./001-cn.jpg" width="220"></td>
+    <td align="center"><img src="./002-en.jpg" width="220"></td>
+    <td align="center"><img src="./003-cn.jpg" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>001 布达拉宫 · 中文</sub></td>
+    <td align="center"><sub>002 维多利亚港 · EN</sub></td>
+    <td align="center"><sub>003 冈仁波齐 · 中文</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./004-en.jpg" width="220"></td>
+    <td align="center"><img src="./005-cn.jpg" width="220"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>004 草原月升 · EN</sub></td>
+    <td align="center"><sub>005 秋林河流 · 中文</sub></td>
+    <td align="center"></td>
+  </tr>
+</table>
+
 | 编号 | 场景 | 主色 | 邮票元素 | 中文标题 | 特点 | 英文书页 | 中文书页 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 001 | 布达拉宫 | 暖红 | 层叠宫墙、金顶、远山 | 宫墙与晨光 | 建筑结构复杂，考验「不扭曲建筑」 | [001-en.jpg](./001-en.jpg) | [001-cn.jpg](./001-cn.jpg) |

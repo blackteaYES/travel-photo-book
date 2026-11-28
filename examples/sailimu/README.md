@@ -11,6 +11,29 @@
 
 本目录只保留压缩后的 12 张书页（宽 720，JPEG），原图不随仓库分发。
 
+<table>
+  <tr>
+    <td align="center"><img src="./01-cn.jpg" width="220"></td>
+    <td align="center"><img src="./02-en.jpg" width="220"></td>
+    <td align="center"><img src="./03-cn.jpg" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>01 破晓湖雾 · 中文</sub></td>
+    <td align="center"><sub>02 日出金湖 · EN</sub></td>
+    <td align="center"><sub>03 环湖野花 · 中文</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./04-en.jpg" width="220"></td>
+    <td align="center"><img src="./05-cn.jpg" width="220"></td>
+    <td align="center"><img src="./06-en.jpg" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>04 果子沟弯桥 · EN</sub></td>
+    <td align="center"><sub>05 黄昏雪山 · 中文</sub></td>
+    <td align="center"><sub>06 星夜毡房 · EN</sub></td>
+  </tr>
+</table>
+
 | 幕 | 时间 | 场景 | 主色 | 英文标题 | 中文标题 | 英文书页 | 中文书页 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | 06:10 | 破晓湖雾 | 雾蓝灰 | FIRST LIGHT ON WATER | 雾醒之前 | [01-en.jpg](./01-en.jpg) | [01-cn.jpg](./01-cn.jpg) |
