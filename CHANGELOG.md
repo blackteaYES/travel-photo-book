@@ -11,6 +11,7 @@
 - `examples/sailimu/`：赛里木湖 6 幕中英双语实测，12 张压缩书页、完整 `scenes.yaml`、01 幕中文版记录。
 - `examples/singles/`：单张精选 5 例中英双语实测，10 张压缩书页、001 例中文版记录。
 - `examples/yueyanglou/README.md`：岳阳楼实测说明独立成页；`examples/README.md` 改为三套实测索引。
+- 安装新增「让 AI 自己装」：一句话指令 + 完整可复制 prompt，含 skills 目录检测、克隆/下载、校验与安全边界。
 
 ### Changed
 

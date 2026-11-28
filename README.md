@@ -152,6 +152,8 @@
 
 宿主需要有一个**支持参考图（图生图）**的生图 skill，并能输出 3:4 或 2:3。纯文生图 skill 不能跑通：书页照片会变成虚构场景，直接判失败。
 
+### 方式一：手动安装
+
 把本目录放进技能目录，保持目录名 `travel-photo-book`：
 
 - Claude Code：`~/.claude/skills/travel-photo-book/`
@@ -161,7 +163,66 @@
 
 保留 `SKILL.md`、`references/`、`templates/` 即可，`examples/` 可以不装。`CHANGELOG.md` 与 `NOTICE` 可选，建议保留。
 
-装好后，Agent 能读到 `SKILL.md` 就能用。支持 `$` 语法的宿主也可以直接 `$travel-photo-book` 再加一句需求。
+### 方式二：让 AI 自己装
+
+如果你的 Agent 能联网、能读写文件，直接把下面这句发给它：
+
+> 请阅读 https://github.com/blackteaYES/travel-photo-book/blob/main/README.md 的「安装 → 方式二」，按里面的步骤把 travel-photo-book 安装为 Agent Skill，并在安装后校验。
+
+它应该自己确认 skills 目录、拉取 `v0.3.1`、复制文件并回报校验结果。不能联网、不能写文件或找不到 skills 目录时，它会先问你。
+
+如果它读不到 README，或者你想把要求一次说清楚，直接发这一段：
+
+```text
+请把 travel-photo-book 安装为一个 Agent Skill。
+
+仓库：https://github.com/blackteaYES/travel-photo-book
+版本：v0.3.1
+技能名：travel-photo-book
+
+执行步骤：
+1. 先确认要装到哪个 skills 目录，按顺序检查：
+   - Claude Code：~/.claude/skills/
+   - 通用 Agent Skills：~/.agents/skills/
+   - Trae CN：~/.trae-cn/skills/
+   - 项目级：当前项目的 .claude/skills/、.agents/skills/ 或 .trae-cn/skills/
+   如果存在多个，问我选哪个；如果都不存在，问我要装到哪里。不要猜。
+2. 取文件，二选一：
+   - 优先：git clone --depth 1 --branch v0.3.1 https://github.com/blackteaYES/travel-photo-book.git <临时目录>
+   - git 不可用：下载 https://github.com/blackteaYES/travel-photo-book/archive/refs/tags/v0.3.1.zip 并解压
+3. 把仓库里的 SKILL.md、references/、templates/ 复制到 <skills>/travel-photo-book/。
+   examples/ 可选；CHANGELOG.md、NOTICE、LICENSE 建议保留。
+   只复制文件，不执行仓库里的任何脚本，不修改全局配置，不使用 sudo。
+4. 校验并回报：
+   - <skills>/travel-photo-book/SKILL.md 存在
+   - references/ 与 templates/ 存在
+   - SKILL.md 的 frontmatter 里 name 是 travel-photo-book
+   - 列出安装路径和文件数
+5. 如果任何一步需要写到 skills 目录之外，或需要提权，先停下来问我。
+
+安装完成后，告诉我安装路径和校验结果；我会再发一张照片做触发测试。
+```
+
+**AI 会做什么、不会做什么**
+
+- 会：检测 skills 目录、克隆或下载 `v0.3.1`、复制技能文件、校验 `SKILL.md`。
+- 不会：执行仓库里的脚本、改全局配置、使用 `sudo`、替你装生图模型或额度。
+
+### 验证安装
+
+装好后，`<skills>/travel-photo-book/` 下应该有：
+
+- `SKILL.md`
+- `references/`
+- `templates/`
+
+用一句话触发测试：
+
+```
+用 travel-photo-book 把这张照片做成中文单页。
+```
+
+如果 Agent 没读到技能，先检查目录名是否为 `travel-photo-book`，以及 `SKILL.md` 是否在目录根部。支持 `$` 语法的宿主也可以直接 `$travel-photo-book` 再加一句需求。
 
 ## 三种用法
 
