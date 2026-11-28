@@ -5,7 +5,7 @@
 这是一个可安装的 Agent Skill，不是模型，也不带额度。它负责结构分析、场景卡、提示词与质检，出图交给宿主已有的生图能力。
 
 - 版本：`0.3.0`（首个公开版本）
-- 实测：赛里木湖 11 组 33 张双语成品；岳阳楼 6 幕中文单语（含已知偏差）
+- 实测：3 套 17 组 45 张；赛里木湖 6 幕中英双语、单张精选 5 例中英双语、岳阳楼 6 幕中文单语（含已知偏差）
 - 许可：MIT。版式提示词原文版权归原作者，见 [NOTICE](./NOTICE)。
 
 ## 版本与发布
@@ -17,18 +17,18 @@
 
 <table>
   <tr>
+    <td><img src="./examples/sailimu/01-cn.jpg" width="200"></td>
+    <td><img src="./examples/singles/001-cn.jpg" width="200"></td>
     <td><img src="./examples/yueyanglou/01.jpg" width="200"></td>
-    <td><img src="./examples/yueyanglou/02.jpg" width="200"></td>
-    <td><img src="./examples/yueyanglou/03.jpg" width="200"></td>
   </tr>
   <tr>
-    <td><img src="./examples/yueyanglou/04.jpg" width="200"></td>
-    <td><img src="./examples/yueyanglou/05.jpg" width="200"></td>
-    <td><img src="./examples/yueyanglou/06.jpg" width="200"></td>
+    <td align="center">赛里木湖 · 破晓湖雾</td>
+    <td align="center">单张精选 · 布达拉宫</td>
+    <td align="center">岳阳楼 · 湖雾楼影</td>
   </tr>
 </table>
 
-> 岳阳楼 6 幕实测输出。版式全部通过，跨幕楼体一致性未通过，详见 [examples](./examples/README.md)。
+> 三套实测共 17 组、45 张图；仓库只保留压缩书页，说明与已知偏差见 [examples](./examples/README.md)。
 
 ## 能做什么
 
@@ -124,7 +124,19 @@ Agent：已更新 04，其余五幕不动。确认后开始出图。
 
 不通过就按 [失败模式](./references/03-失败模式.md) 做单点修复，一次只改一个约束，最多重试 2 次。
 
-## 一个真实例子：岳阳楼的一天
+## 实测示例
+
+三套实测覆盖了多幕故事与单页两种用法：
+
+| 系列 | 用法 | 规模 | 语言 | 书页 | 结论 |
+| --- | --- | --- | --- | --- | --- |
+| [赛里木湖的一天](./examples/sailimu/README.md) | 多幕故事 | 6 幕 | 中英双语 | 12 | 全部通过 |
+| [单张精选](./examples/singles/README.md) | 单页精选 | 5 例 | 中英双语 | 10 | 全部通过 |
+| [岳阳楼的一天](./examples/yueyanglou/README.md) | 多幕故事 | 6 幕 | 仅中文 | 6 | 版式通过，含已知偏差 |
+
+赛里木湖用一天里的六种光色检验「从原照提取主导色」；单张精选把同一份提示词换到建筑、夜景、雪山、暗光草原与高纹理秋林。11 组、33 张，未发生尺寸或端点回退，唯一偏差是 05 幕左页取到紫色而非「紫金」。
+
+### 岳阳楼：含已知偏差的一组
 
 2026-11-23 用本技能在宿主的 `gpt-image-2` 上跑的一组：6 幕、仅中文、12 张图（6 张原图 + 6 张书页）。
 
@@ -203,12 +215,14 @@ travel-photo-book/
 │   ├── 场景卡.yaml             # Agent 落盘用的内部格式
 │   └── prompt-record.md        # 每张图的记录模板
 └── examples/
-    ├── README.md               # 实测说明与已知偏差
-    └── yueyanglou/             # 岳阳楼 6 幕（压缩图 + 场景卡 + 一份记录）
+    ├── README.md               # 三套实测索引与已知偏差
+    ├── sailimu/                # 赛里木湖 6 幕（12 张压缩书页 + 场景卡 + 一份记录）
+    ├── singles/                # 单张精选 5 例（10 张压缩书页 + 一份记录）
+    └── yueyanglou/             # 岳阳楼 6 幕（6 张压缩书页 + 场景卡 + 一份记录）
 ```
 
 ## 出处
 
 - 版式提示词原文：《我用了一条提示词，把相册里吃灰的旅行照片做成了一本书》，2026-10-09，https://mp.weixin.qq.com/s/XGVNMfvjCVg6u6d8874yag
-- 实测依据：赛里木湖 11 组 33 张双语成品；岳阳楼 6 幕中文单语。
+- 实测依据：赛里木湖 6 幕中英双语（18 张）、单张精选 5 例中英双语（15 张）、岳阳楼 6 幕中文单语（12 张），共 45 张。
 - 提示词原文版权归原作者，本仓库仅作版式研究与复用记录；商用前请自行确认授权。完整说明见 [NOTICE](./NOTICE)。

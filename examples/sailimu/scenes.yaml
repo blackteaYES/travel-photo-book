@@ -1,0 +1,96 @@
+series:
+  name: 001-赛里木湖的一天
+  type: story
+  original_policy: generate
+  languages: [en, cn]
+
+scenes:
+  - id: "01"
+    scene: 破晓湖雾
+    time: "06:10"
+    dominant_color: 雾蓝灰
+    keep: [湖面, 远山脊线, 前景芦苇与湿石, 贴水薄雾]
+    stamp_elements: [远山脊线, 薄雾, 芦苇]
+    title_en: FIRST LIGHT ON WATER
+    verse_en: [The mist is still asleep., The lake is already awake.]
+    title_cn: 雾醒之前
+    verse_cn: [雾还没有醒，, 湖先醒了。]
+    original_prompt: >-
+      真实旅行摄影，清晨 6:10 的赛里木湖，湖面浮着薄雾，远山只露出冷灰色的脊线，天空是低饱和的冷蓝灰。竖构图 3:4。手机随手拍，24mm 广角，低机位贴近水面，自然光，真实色彩，轻微噪点，无滤镜，无文字，无水印。前景左侧有一小片芦苇和湿石，中景是平静的湖面和一层薄雾，远景是模糊的山脊；右侧远处有一辆停着的车和两个很小的游客身影，让画面像真实旅行现场，而不是空景明信片。地平线略低于画面中线，湖面占下半部，天空占上半部。避免 HDR、电影感调色、塑料质感、完美对称、过度锐化、无人机航拍感。
+    notes: 山脊走向为全系列基准；06 与 01 机位呼应，形成清晨与夜里的对照。
+
+  - id: "02"
+    scene: 日出金湖
+    time: "07:40"
+    dominant_color: 金橙
+    keep: [湖面光带, 低角度太阳, 左侧毡房轮廓, 前景湿石]
+    stamp_elements: [毡房, 朝阳, 湖面光带]
+    title_en: GOLDEN LAKE AT DAWN
+    verse_en: [Gold arrives without a sound., The water keeps it.]
+    title_cn: 日出金湖
+    verse_cn: [光落下来，没有声音。, 湖水把它留下。]
+    original_prompt: >-
+      真实旅行摄影，清晨 7:40 的赛里木湖日出，太阳刚越过东侧山脊，湖面出现一条金橙色光带。竖构图 3:4。手机随手拍，24mm 广角，机位在砾石湖岸，略微俯视湿石与浅水。画面左侧岸边有一顶白色毡房的剪影和一根晾衣绳，右侧湖面开阔，远处山脊是冷灰剪影，天空从金色过渡到淡蓝，少量碎云。自然光，真实色彩，轻微噪点，无滤镜，无文字，无水印。前景是深色湿石和浅水，中景是金色光带与细浪，远景是山脊。避免 HDR、过饱和、塑料质感、完美对称、无人机航拍感。
+    notes: 毡房与 06 为同一顶，位于湖的东南岸；光来自东侧山脊。
+
+  - id: "03"
+    scene: 环湖野花
+    time: "10:30"
+    dominant_color: 草绿
+    keep: [环湖公路弯道, 路肩野花, 湖岸线, 白色边线]
+    stamp_elements: [野花, 公路弯道, 湖岸]
+    title_en: WILD ROAD BY THE LAKE
+    verse_en: [Follow the road of flowers., It ends where the wind begins.]
+    title_cn: 湖岸花路
+    verse_cn: [沿着花开的路走，, 风起的地方是尽头。]
+    original_prompt: >-
+      真实旅行摄影，上午 10:30 的赛里木湖环湖公路，柏油路在湖岸绕出一个缓弯，路肩开满黄色和紫色野花。竖构图 3:4。手机随手拍，24mm 广角，站在路肩俯拍路面与花丛，路面占据下半部，湖水与远山在上半部。自然光，天空有薄云，真实色彩，轻微噪点，无滤镜，无文字，无水印。路面上有一道磨旧的白色边线，远处有一位骑行者的小小背影，让画面像真实旅行途中。避免 HDR、过饱和、塑料质感、完美对称、无人机航拍感。
+    notes: 唯一以公路为主体的幕；远处仍保留湖岸线。
+
+  - id: "04"
+    scene: 果子沟弯桥
+    time: "14:00"
+    dominant_color: 灰绿
+    keep: [高架弯桥, 双隧道口, 云杉林, 前景护栏]
+    stamp_elements: [弯桥, 双隧道, 杉林]
+    title_en: THE BRIDGE THROUGH VALLEY
+    verse_en: [The bridge bends into the valley., Then the mountain keeps it.]
+    title_cn: 山谷弯桥
+    verse_cn: [桥在山谷里转弯，, 山把它收进怀里。]
+    original_prompt: >-
+      真实旅行摄影，下午 14:00 的果子沟高架桥，混凝土连续梁桥在山谷里绕出一个大弯，桥面钻进两孔隧道。竖构图 3:4。手机随手拍，35mm 焦段，从公路边的观景平台拍摄，前景有一段护栏和几株野草。自然光，天空有薄云，真实色彩，轻微噪点，无滤镜，无文字，无水印。中景是横跨山谷的弯桥与桥墩，远景是密集的云杉林和山坡，桥上有两三辆很小的货车。避免 HDR、过饱和、塑料质感、完美对称、无人机航拍感。
+    notes: 唯一离开湖边的场景；山谷出口仍朝向湖。
+
+  - id: "05"
+    scene: 黄昏雪山
+    time: "18:50"
+    dominant_color: 紫金
+    keep: [雪峰轮廓, 落日侧光, 湖面倒影, 前景湿石]
+    stamp_elements: [雪峰, 落日, 湖面]
+    title_en: LAST LIGHT ON SNOW
+    verse_en: [The last light stays., The snow remembers it.]
+    title_cn: 雪峰余晖
+    verse_cn: [最后的光停住了，, 雪把它记住。]
+    original_prompt: >-
+      真实旅行摄影，傍晚 18:50 的赛里木湖，太阳低垂在西侧山脊上方，雪峰被暖光照亮，湖面映出紫金色倒影。竖构图 3:4。手机随手拍，24mm 广角，低机位在湖岸砾石上，前景是几块被浪打湿的石头和一小片浅水。自然光，天空有横向薄云，真实色彩，轻微噪点，无滤镜，无文字，无水印。中景是平静湖面与暖色反光，远景是带残雪的连绵山脊，山脊走向与清晨一致。右侧岸边有一个很小的游客剪影。避免 HDR、过饱和、塑料质感、完美对称、无人机航拍感。
+    notes: 实际左页取到紫色，与「紫金」有冷暖差，按「提取一种主导色」判合格。
+
+  - id: "06"
+    scene: 星夜毡房
+    time: "21:30"
+    dominant_color: 深蓝
+    keep: [银河, 毡房灯光, 湖面星点倒影, 黑色山脊]
+    stamp_elements: [银河带, 毡房灯, 湖面星点]
+    title_en: STARS OVER THE YURT
+    verse_en: [The stars lie down on the lake., The night stays a little longer.]
+    title_cn: 湖上星河
+    verse_cn: [星星落在湖面上，, 夜又多留了一会儿。]
+    original_prompt: >-
+      真实旅行摄影，夜里 21:30 的赛里木湖，银河横跨天空，湖面倒映出星点，岸边有一顶亮着暖灯的毡房。竖构图 3:4。手机夜间长曝光，24mm 广角，低机位贴近湖岸，前景是暗色石头与草。真实色彩，可见噪点，银河呈淡白蓝色，毡房窗户透出橙黄灯光，远处山脊是黑色剪影，无月光。无滤镜，无文字，无水印。避免 HDR、过饱和、塑料质感、完美对称、无人机航拍感。
+    notes: 毡房与 02 同一顶；机位与 01 呼应，形成清晨与夜里的对照。
+
+continuity:
+  - 同一片湖、同一侧远山：六幕的山脊线走向以 01 为基准，不能每幕换一座山。
+  - 毡房只在 02、06 出现，且是同一顶，位于湖的东南岸。
+  - 04 是唯一离开湖边的场景，但仍能看到湖的方向（山谷出口朝向湖）。
+  - 主色顺序：雾蓝灰 → 金橙 → 草绿 → 灰绿 → 紫金 → 深蓝，不重复。

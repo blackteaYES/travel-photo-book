@@ -39,8 +39,8 @@
 
 ```
 生图 skill：gpt-image-2-1.1.2（宿主已安装的 gpt-image-2）
-参考图：examples/yueyanglou/01-original.png（本地原图，未随仓库分发）
-输出：examples/yueyanglou/03-travelbook-cn.png（对外分发时压缩为 01.jpg）
+参考图：01-original.png（本组原图，未随仓库分发）
+输出：03-travelbook-cn.png → 仓库内 01.jpg（压缩图）
 画幅：1152x1536 → 1086x1448（3:4）
 参数：gpt-image-2.6-sunburst，image-to-image，单次调用
 ```
