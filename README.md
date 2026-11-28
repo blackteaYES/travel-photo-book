@@ -4,16 +4,16 @@
 
 这是一个可安装的 Agent Skill，不是模型，也不带额度。它负责结构分析、场景卡、提示词与质检，出图交给宿主已有的生图能力。
 
-- 版本：`0.3.0`（首个公开版本）
+- 版本：`0.3.1`
 - 实测：3 套 17 组 45 张；赛里木湖 6 幕中英双语、单张精选 5 例中英双语、岳阳楼 6 幕中文单语（含已知偏差）
 - 许可：MIT。版式提示词原文版权归原作者，见 [NOTICE](./NOTICE)。
 
 ## 版本与发布
 
-- 当前版本：`0.3.0`（首个公开版本）
+- 当前版本：`0.3.1`
 - Release：[github.com/blackteaYES/travel-photo-book/releases](https://github.com/blackteaYES/travel-photo-book/releases)
 - 变更记录：[CHANGELOG.md](./CHANGELOG.md)
-- 下载安装：优先使用 Release 里的 `travel-photo-book-v0.3.0.zip`；也可以克隆仓库后取 `v0.3.0` tag。
+- 下载安装：优先使用 Release 里的 `travel-photo-book-v0.3.1.zip`；也可以克隆仓库后取 `v0.3.1` tag。
 
 <table>
   <tr>
@@ -202,7 +202,8 @@ travel-photo-book/
 ├── NOTICE                      # 第三方提示词版权说明
 ├── LICENSE
 ├── release-notes/
-│   └── v0.3.0.md               # v0.3.0 Release 正文
+│   ├── v0.3.0.md               # 首个公开版本
+│   └── v0.3.1.md               # 示例补全与实测口径修正
 ├── references/
 │   ├── 01-结构层提取.md        # 出提示词前的结构分析清单
 │   ├── 02-场景卡规范.md        # 输入格式、校验规则、自定义方式

@@ -2,7 +2,9 @@
 
 本项目的所有重要变更都记录在这里。格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)。
 
-## [Unreleased]
+## [0.3.1] - 2026-11-28
+
+补丁版本。不改变技能流程与提示词，只补齐实测示例、修正实测口径。
 
 ### Added
 
@@ -14,6 +16,7 @@
 
 - 修正实测口径：原「赛里木湖 11 组 33 张」拆为赛里木湖 6 组与单张精选 5 组；README、SKILL 与示例说明按系列分别记录。
 - 根 README 示例区改为三套索引，只展示每组一张代表图。
+- Release 包改为带 `travel-photo-book/` 顶层目录，`examples/` 的 28 张压缩书页随包分发。
 
 ## [0.3.0] - 2026-11-23
 
@@ -48,3 +51,4 @@
 - 安装后保留 `SKILL.md`、`references/`、`templates/` 即可；`examples/` 可选。
 
 [0.3.0]: https://github.com/blackteaYES/travel-photo-book/releases/tag/v0.3.0
+[0.3.1]: https://github.com/blackteaYES/travel-photo-book/releases/tag/v0.3.1
